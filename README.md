@@ -8,11 +8,11 @@ Small hybrid post-quantum fixes for TLS and SSH, each with a handshake test as p
 - Adds a test that runs real handshakes and checks both cases.
 
 **Recent work**
+- Fleet: the team invited our [PR #61139](https://github.com/fleetdm/fleet/pull/61139), which adds X25519MLKEM768 and SecP384r1MLKEM1024 to Fleet server's TLS profiles. Merged.
 - remark42: [reported](https://github.com/umputun/remark42/issues/2576) that SSL mode never offered ML-KEM. The maintainers fixed it in [#2579](https://github.com/umputun/remark42/pull/2579).
 - Velociraptor: [reported](https://github.com/Velocidex/velociraptor/issues/5201) that the server's curve list turned off hybrid key exchange. Fixed in [#5222](https://github.com/Velocidex/velociraptor/pull/5222).
 - Vald: [reported](https://github.com/vdaas/vald/issues/3680) that the default TLS curve list blocked hybrid key exchange. Fixed in [#3683](https://github.com/vdaas/vald/pull/3683).
 - ORAS: [PR #2532](https://github.com/oras-project/oras/pull/2532) adds a flag to choose TLS key exchanges, including ML-KEM-1024. Under review.
-- Fleet: [PR #61139](https://github.com/fleetdm/fleet/pull/61139) adds hybrid key exchange to the server. Under review.
 
 **How we work with open-source projects**
 - We open an issue first and send a PR only if the maintainers want one.
