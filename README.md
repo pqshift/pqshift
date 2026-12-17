@@ -8,6 +8,7 @@ Small hybrid post-quantum fixes for TLS and SSH, each with a handshake test as p
 - Adds a test that runs real handshakes and checks both cases.
 
 **Recent work**
+- DietPi: [reported](https://github.com/MichaIng/DietPi/issues/8554) that the packaged HAProxy config blocked hybrid key exchange on Debian 13. Fixed the same day in [eeccb21](https://github.com/MichaIng/DietPi/commit/eeccb217b422c3a19a7bf0a024d26a352d9f4050).
 - Beszel: the team invited our [PR #3055](https://github.com/henrygd/beszel/pull/3055), which makes hub-to-agent SSH prefer mlkem768x25519-sha256. Merged.
 - ORAS: our [PR #2532](https://github.com/oras-project/oras/pull/2532) adds `--tls-key-exchange`, including ML-KEM-1024 for CNSA 2.0. Merged.
 - agentrq: [reported](https://github.com/agentrq/agentrq/issues/1895) that the server's curve list blocked hybrid key exchange. Fixed the same day in [#1901](https://github.com/agentrq/agentrq/pull/1901).
