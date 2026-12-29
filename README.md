@@ -8,6 +8,7 @@ Small hybrid post-quantum fixes for TLS and SSH, each with a handshake test as p
 - Adds a test that runs real handshakes and checks both cases.
 
 **Recent work**
+- bex: [reported](https://github.com/bex-co/bex/issues/507) that the SSH gateway did not offer mlkem768x25519-sha256. The team added it in [2d1be65](https://github.com/bex-co/bex/commit/2d1be65dbfe2084e17411baab62a93394c75eec0) and checked it on production.
 - Flagr: [reported](https://github.com/openflagr/flagr/issues/831) that the generated HTTPS server pinned TLS to P-256. The maintainer regenerated it without the pin in [#832](https://github.com/openflagr/flagr/pull/832), merged the next day.
 - DietPi: [reported](https://github.com/MichaIng/DietPi/issues/8554) that the packaged HAProxy config blocked hybrid key exchange on Debian 13. Fixed the same day in [eeccb21](https://github.com/MichaIng/DietPi/commit/eeccb217b422c3a19a7bf0a024d26a352d9f4050).
 - Beszel: the team invited our [PR #3055](https://github.com/henrygd/beszel/pull/3055), which makes hub-to-agent SSH prefer mlkem768x25519-sha256. Merged.
